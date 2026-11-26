@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#181411">
+  <meta name="theme-color" content="#1d242c">
   <meta name="description" content="PSU Streak — Telegram-бот, который помогает отмечаться на парах, сохранять серию посещений и видеть свой прогресс.">
   <title>PSU Streak — зажги свой стрик</title>
   <link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png">
@@ -14,23 +14,6 @@
 </head>
 <body>
   <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="icon-arrow" viewBox="0 0 24 24">
-      <path d="M4.5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="icon-arrow-up" viewBox="0 0 24 24">
-      <path d="M5 19 19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="icon-spark" viewBox="0 0 32 32">
-      <path d="M16 1.5 19.5 12.5 30.5 16l-11 3.5L16 30.5l-3.5-11L1.5 16l11-3.5L16 1.5Z" fill="currentColor"/>
-    </symbol>
-    <symbol id="icon-check" viewBox="0 0 24 24">
-      <path d="m4.5 12 5.1 5.1L19.5 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="icon-photo" viewBox="0 0 40 40">
-      <rect x="4.5" y="7.5" width="31" height="25" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
-      <circle cx="14" cy="16" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
-      <path d="m6 29 9-9 6 6 5-5 8 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
     <symbol id="icon-scan" viewBox="0 0 40 40">
       <path d="M14 5H9a4 4 0 0 0-4 4v5m21-9h5a4 4 0 0 1 4 4v5M5 26v5a4 4 0 0 0 4 4h5m21-9v5a4 4 0 0 1-4 4h-5M4 20h32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
       <path d="m15 21 3.5 3.5L26 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -38,10 +21,6 @@
     <symbol id="icon-people" viewBox="0 0 40 40">
       <circle cx="20" cy="13" r="5" fill="none" stroke="currentColor" stroke-width="1.8"/>
       <path d="M10.5 33v-3.5a9.5 9.5 0 0 1 19 0V33H10.5ZM8.5 14a4 4 0 0 0-2.4 7.2M31.5 14a4 4 0 0 1 2.4 7.2M5 33v-3a7 7 0 0 1 3.5-6.1M35 33v-3a7 7 0 0 0-3.5-6.1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="icon-shield" viewBox="0 0 24 24">
-      <path d="M12 2.5 20 6v6c0 5-3.4 8-8 9.5C7.4 20 4 17 4 12V6l8-3.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
-      <path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
     </symbol>
     <symbol id="icon-lock" viewBox="0 0 24 24">
       <rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
@@ -55,7 +34,7 @@
   <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="PSU Streak — на главную">
-        <span class="brand-mark"><img src="assets/logo.png" alt="Логотип PSU Streak" width="30" height="34"></span>
+        <span class="brand-mark"><img src="assets/logo.png" alt="Логотип PSU Streak" width="36" height="36"></span>
         <span class="brand-name">PSU<span>STREAK</span></span>
       </a>
     </div>
@@ -64,7 +43,6 @@
   <main>
     <!-- ============ HERO ============ -->
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-grain" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-copy">
           <h1 id="hero-title">Зажги свой<br><span>стрик<span class="hero-dot">.</span></span></h1>
@@ -73,24 +51,22 @@
             <span class="fact-chip"><svg aria-hidden="true"><use href="#icon-tg"/></svg> Работает в Telegram</span>
             <span class="fact-chip"><svg aria-hidden="true"><use href="#icon-people"/></svg> ФИО привязывается один раз</span>
             <span class="fact-chip"><svg aria-hidden="true"><use href="#icon-scan"/></svg> Расписание загружается из ЕТИС</span>
-            <span class="fact-chip"><svg aria-hidden="true"><use href="#icon-spark"/></svg> Монеты за выполненные задания</span>
           </div>
         </div>
 
-        <div class="hero-visual" id="demo" aria-label="Скриншот интерфейса бота PSU Streak в Telegram">
+        <div class="hero-visual" aria-label="Экран бота PSU Streak в Telegram">
           <div class="hero-orbit orbit-one" aria-hidden="true"></div>
           <div class="hero-orbit orbit-two" aria-hidden="true"></div>
-          <div class="hero-flame" aria-hidden="true"><img src="assets/logo.png" alt="" width="150" height="170"></div>
           <div class="phone">
             <div class="phone-screen">
               <img src="assets/phone-screen.jpg" width="1080" height="2160" alt="Экран бота PSU Streak: стрик 12 дней подряд, 110 монет и задание с наградой" loading="eager" decoding="async">
             </div>
           </div>
-          <span class="visual-caption">ИНТЕРФЕЙС БОТА <span>↗</span></span>
+          <span class="visual-caption">ИНТЕРФЕЙС БОТА <span>&#8599;</span></span>
         </div>
       </div>
       <div class="container hero-bottom">
-        <span class="hero-bottom-label">МЕХАНИКА<br>В ТРЁХ ШАГАХ <span aria-hidden="true">↘</span></span>
+        <span class="hero-bottom-label">МЕХАНИКА<br>В ТРЁХ ШАГАХ <span aria-hidden="true">&#8600;</span></span>
         <span><b>01</b> Староста загружает расписание</span>
         <span><b>02</b> Привяжи ФИО к профилю</span>
         <span><b>03</b> Отмечайся на парах</span>
@@ -100,18 +76,18 @@
     <!-- ============ 01 ИДЕЯ ============ -->
     <section class="section" id="idea" aria-labelledby="idea-title">
       <div class="container">
-        <div class="section-top reveal"><span class="section-index">01 / ИДЕЯ</span><span>ЗАЧЕМ ЭТО НУЖНО</span></div>
+        <div class="section-top"><span class="section-index">01 / ИДЕЯ</span><span>ЗАЧЕМ ЭТО НУЖНО</span></div>
         <div class="idea-layout">
-          <div class="idea-main reveal">
+          <div class="idea-main">
             <h2 class="display-heading" id="idea-title">Посещения,<br>которые видно<br><span class="orange-text">в динамике.</span></h2>
             <p class="lead-p">Обычная отметка в журнале фиксирует факт посещения, но не показывает студенту прогресс и не помогает сформировать привычку ходить на занятия регулярно.</p>
           </div>
-          <div class="idea-aside reveal">
+          <div class="idea-aside">
             <p>PSU Streak связывает профиль студента с расписанием его группы. Староста загружает в бота HTML-страницу расписания из ЕТИС, а студент один раз указывает своё ФИО. После настройки бот показывает актуальные пары и позволяет отмечаться без повторного ввода данных.</p>
             <p><strong>Каждый отмеченный учебный день становится частью личной серии.</strong> Студент видит длину стрика, свой рекорд и историю посещений, а бот напоминает о занятиях по загруженному расписанию.</p>
           </div>
         </div>
-        <div class="compare reveal">
+        <div class="compare">
           <div class="compare-row compare-head"><span>БЫЛО</span><span>СТАЛО С PSU STREAK</span></div>
           <div class="compare-row"><span>Расписание нужно искать в ЕТИС</span><span>Актуальные пары доступны прямо в Telegram-боте</span></div>
           <div class="compare-row"><span>Данные приходится вводить повторно</span><span>ФИО привязывается к профилю один раз</span></div>
@@ -122,15 +98,15 @@
     </section>
 
     <!-- ============ 02 КАК ЭТО РАБОТАЕТ ============ -->
-    <section class="section" id="how" aria-labelledby="how-title">
+    <section class="section section-alt" id="how" aria-labelledby="how-title">
       <div class="container">
-        <div class="section-top reveal"><span class="section-index">02 / КАК ЭТО РАБОТАЕТ</span><span>ТРИ ШАГА В БОТЕ</span></div>
-        <div class="section-heading reveal">
+        <div class="section-top"><span class="section-index">02 / КАК ЭТО РАБОТАЕТ</span><span>ТРИ ШАГА В БОТЕ</span></div>
+        <div class="section-heading">
           <h2 class="display-heading" id="how-title">Одна настройка.<br><span class="orange-text">Дальше — одна кнопка.</span></h2>
           <p>Для запуска группы староста загружает расписание, а студент привязывает своё ФИО. После этого бот сам показывает нужные занятия — остаётся только открыть Telegram и отметить присутствие.</p>
         </div>
         <div class="steps-grid">
-          <article class="step-card reveal">
+          <article class="step-card">
             <div class="step-card-top"><span>ШАГ 01 / СТАРОСТА</span><svg aria-hidden="true"><use href="#icon-scan"/></svg></div>
             <div class="step-number" aria-hidden="true">01</div>
             <div class="step-card-bottom"><h3>Загрузить расписание</h3>
@@ -138,7 +114,7 @@
               <p>Бот разбирает файл и добавляет <strong>даты, время, названия дисциплин и аудитории</strong>. Если расписание изменилось, достаточно загрузить свежую HTML-страницу ещё раз.</p>
             </div>
           </article>
-          <article class="step-card reveal">
+          <article class="step-card">
             <div class="step-card-top"><span>ШАГ 02 / СТУДЕНТ</span><svg aria-hidden="true"><use href="#icon-people"/></svg></div>
             <div class="step-number" aria-hidden="true">02</div>
             <div class="step-card-bottom"><h3>Привязать ФИО</h3>
@@ -146,8 +122,8 @@
               <p>Повторная регистрация не нужна: при следующих запусках бот сразу узнаёт пользователя и показывает расписание его группы.</p>
             </div>
           </article>
-          <article class="step-card step-card-accent reveal">
-            <div class="step-card-top"><span>ШАГ 03 / НА ПАРЕ</span><svg aria-hidden="true"><use href="#icon-check"/></svg></div>
+          <article class="step-card step-card-accent">
+            <div class="step-card-top"><span>ШАГ 03 / НА ПАРЕ</span><svg aria-hidden="true"><use href="#icon-scan"/></svg></div>
             <div class="step-number" aria-hidden="true">03</div>
             <div class="step-card-bottom"><h3>Отметиться на занятии</h3>
               <p>На паре студент открывает бота, выбирает текущее занятие из расписания и нажимает кнопку <strong>«Отметиться»</strong>.</p>
@@ -157,7 +133,7 @@
         </div>
 
         <div class="info-panels">
-          <div class="info-panel reveal">
+          <div class="info-panel">
             <div class="info-panel-head"><svg aria-hidden="true"><use href="#icon-scan"/></svg><h3>Как загрузить расписание из ЕТИС</h3></div>
             <ul class="check-list">
               <li>Открыть в ЕТИС страницу расписания нужной учебной группы</li>
@@ -167,7 +143,7 @@
               <li>При изменениях в расписании загрузить обновлённый файл</li>
             </ul>
           </div>
-          <div class="info-panel reveal">
+          <div class="info-panel">
             <div class="info-panel-head"><svg aria-hidden="true"><use href="#icon-lock"/></svg><h3>Что требуется от студента</h3></div>
             <ul class="check-list">
               <li>Запустить бота и выбрать свою учебную группу</li>
@@ -178,26 +154,26 @@
             </ul>
           </div>
         </div>
-        <div class="steps-note reveal"><span class="note-dot"></span><span>Староста может назначить помощников для загрузки расписания. Чтобы стать помощником, открой вкладку <strong>«Профиль»</strong> в боте и передай свой <strong>Telegram ID</strong> старосте.</span></div>
+        <div class="steps-note"><span class="note-dot"></span><span>Староста может назначить помощников для загрузки расписания. Чтобы стать помощником, открой вкладку <strong>«Профиль»</strong> в боте и передай свой <strong>Telegram ID</strong> старосте.</span></div>
       </div>
     </section>
 
     <!-- ============ 03 МЕХАНИКА ============ -->
     <section class="section" id="features" aria-labelledby="features-title">
       <div class="container">
-        <div class="section-top reveal"><span class="section-index">03 / ВОЗМОЖНОСТИ</span><span>ИГРОВАЯ МЕХАНИКА</span></div>
-        <div class="section-heading reveal">
+        <div class="section-top"><span class="section-index">03 / ВОЗМОЖНОСТИ</span><span>ИГРОВАЯ МЕХАНИКА</span></div>
+        <div class="section-heading">
           <h2 class="display-heading" id="features-title">Стрик, статистика<br><span class="orange-text">и свой стиль.</span></h2>
           <p>В центре — личная регулярность: понятная отметка на паре и история посещений. Темы интерфейса и сменные рамки аватара помогают настроить оформление под себя.</p>
         </div>
         <div class="feature-grid feature-grid-simple">
-          <article class="feature-card reveal">
-            <div class="feature-card-meta"><span>01 / ЛИЧНЫЙ ПРОГРЕСС</span><span>↗</span></div>
+          <article class="feature-card">
+            <div class="feature-card-meta"><span>01 / ЛИЧНЫЙ ПРОГРЕСС</span><span>&#8599;</span></div>
             <h3>Личный стрик</h3>
             <p>Каждый полностью отмеченный учебный день — <strong>+1 к личной серии</strong>. Отмечайся на занятиях по расписанию группы, сохраняй регулярность и следи за своим прогрессом в профиле.</p>
           </article>
-          <article class="feature-card reveal">
-            <div class="feature-card-meta"><span>02 / РАСПИСАНИЕ</span><span>↗</span></div>
+          <article class="feature-card">
+            <div class="feature-card-meta"><span>02 / РАСПИСАНИЕ</span><span>&#8599;</span></div>
             <h3>Пары на сегодня</h3>
             <p>Бот показывает расписание группы из загруженного HTML-файла ЕТИС: время, дисциплину и аудиторию. Текущее занятие находится в одном экране с кнопкой отметки.</p>
             <div class="lesson-preview" aria-label="Пример занятия в расписании">
@@ -206,18 +182,18 @@
               <small>Отметка доступна в боте</small>
             </div>
           </article>
-          <article class="feature-card reveal">
-            <div class="feature-card-meta"><span>03 / СТАТИСТИКА</span><span>↗</span></div>
+          <article class="feature-card">
+            <div class="feature-card-meta"><span>03 / СТАТИСТИКА</span><span>&#8599;</span></div>
             <h3>История посещений</h3>
             <p>В профиле видно текущий стрик, личный рекорд и календарь отмеченных учебных дней. Вся статистика показывает только собственную динамику.</p>
             <div class="week-mini" aria-hidden="true"><span class="done">ПН</span><span class="done">ВТ</span><span class="done">СР</span><span class="done">ЧТ</span><span class="done">ПТ</span><span>СБ</span><span>ВС</span></div>
           </article>
-          <article class="feature-card reveal">
-            <div class="feature-card-meta"><span>04 / ОФОРМЛЕНИЕ</span><span>↗</span></div>
+          <article class="feature-card">
+            <div class="feature-card-meta"><span>04 / ОФОРМЛЕНИЕ</span><span>&#8599;</span></div>
             <h3>Темы и рамки аватара</h3>
             <p>Выбирай тему интерфейса и меняй рамку аватара, чтобы оформить профиль под себя. Эти настройки меняют только внешний вид и не влияют на стрик или статистику.</p>
           </article>
-          <article class="feature-card coin-card reveal">
+          <article class="feature-card coin-card">
             <div class="feature-card-meta"><span>05 / ВАЛЮТА И ЗАДАНИЯ</span></div>
             <h3>Монеты и задания</h3>
             <p>Монеты — внутренняя валюта PSU Streak. Их можно заработать, выполняя задания. Если задание не подходит, его можно заменить: доступно до трёх замен в день.</p>
@@ -227,15 +203,15 @@
     </section>
 
     <!-- ============ 04 ДЛЯ КОГО ============ -->
-    <section class="section" id="audience" aria-labelledby="audience-title">
+    <section class="section section-alt" id="audience" aria-labelledby="audience-title">
       <div class="container">
-        <div class="section-top reveal"><span class="section-index">04 / ДЛЯ КОГО</span><span>ПОЛЬЗА ДЛЯ КАЖДОГО</span></div>
-        <div class="section-heading reveal">
+        <div class="section-top"><span class="section-index">04 / ДЛЯ КОГО</span><span>ПОЛЬЗА ДЛЯ КАЖДОГО</span></div>
+        <div class="section-heading">
           <h2 class="display-heading" id="audience-title">Один бот.<br><span class="orange-text">Польза для всех.</span></h2>
           <p>PSU Streak связывает расписание группы с личным профилем студента и упрощает отметку посещения для всех участников учебного процесса.</p>
         </div>
         <div class="audience-grid">
-          <article class="audience-card reveal">
+          <article class="audience-card">
             <span class="audience-num">01</span>
             <div class="audience-icon"><img src="assets/logo.png" alt=""></div>
             <h3>Студентам</h3>
@@ -246,7 +222,7 @@
               <li>Личный стрик, рекорд и история учебных дней</li>
             </ul>
           </article>
-          <article class="audience-card reveal">
+          <article class="audience-card">
             <span class="audience-num">02</span>
             <div class="audience-icon"><svg aria-hidden="true"><use href="#icon-people"/></svg></div>
             <h3>Старостам</h3>
@@ -257,7 +233,7 @@
               <li>Не нужно вручную добавлять каждую пару в бота</li>
             </ul>
           </article>
-          <article class="audience-card reveal">
+          <article class="audience-card">
             <span class="audience-num">03</span>
             <div class="audience-icon"><svg aria-hidden="true"><use href="#icon-scan"/></svg></div>
             <h3>Деканатам и преподавателям</h3>
@@ -274,7 +250,7 @@
 
     <!-- ============ ГДЕ ВСТРЕТИМСЯ ============ -->
     <div class="container contact-strip">
-      <div class="channels reveal">
+      <div class="channels">
         <span class="channels-label">ГДЕ ВСТРЕТИМСЯ</span>
         <div class="channels-list">
           <a href="https://t.me/PSU_STREAK_bot"><svg aria-hidden="true"><use href="#icon-tg"/></svg> Telegram-бот</a>
@@ -286,49 +262,49 @@
     <!-- ============ 05 КОМАНДА ============ -->
     <section class="section" id="team" aria-labelledby="team-title">
       <div class="container">
-        <div class="section-top reveal"><span class="section-index">05 / КОМАНДА</span><span>ЛЮДИ ЗА ПРОЕКТОМ</span></div>
-        <div class="section-heading reveal">
+        <div class="section-top"><span class="section-index">05 / КОМАНДА</span><span>ЛЮДИ ЗА ПРОЕКТОМ</span></div>
+        <div class="section-heading">
           <h2 class="display-heading" id="team-title">Те, кто зажигает<br><span class="orange-text">PSU Streak.</span></h2>
           <p>От идеи и дизайна до разработки и продвижения — над проектом работает команда из шести человек. У каждого своя зона ответственности.</p>
         </div>
         <div class="team-grid">
-          <article class="team-card reveal">
-            <div class="team-card-top"><span>01 / УПРАВЛЕНИЕ</span><span>↗</span></div>
+          <article class="team-card">
+            <div class="team-card-top"><span>01 / УПРАВЛЕНИЕ</span><span>&#8599;</span></div>
             <div class="team-monogram">МШ</div>
             <h3>Михаил Шутылев</h3><p class="team-patronym">Антонович</p>
             <span class="team-role">Руководитель проекта</span>
             <p class="team-desc">Продуктовая стратегия, организация работы команды и коммуникация с университетом.</p>
           </article>
-          <article class="team-card reveal">
-            <div class="team-card-top"><span>02 / ДИЗАЙН</span><span>↗</span></div>
+          <article class="team-card">
+            <div class="team-card-top"><span>02 / ДИЗАЙН</span><span>&#8599;</span></div>
             <div class="team-monogram">ЖК</div>
             <h3>Жамшид Курбанов</h3><p class="team-patronym">Аъзамович</p>
             <span class="team-role">Дизайнер</span>
             <p class="team-desc">Интерфейс бота и сайта, фирменный стиль и визуальные материалы.</p>
           </article>
-          <article class="team-card reveal">
-            <div class="team-card-top"><span>03 / ДИЗАЙН</span><span>↗</span></div>
+          <article class="team-card">
+            <div class="team-card-top"><span>03 / ДИЗАЙН</span><span>&#8599;</span></div>
             <div class="team-monogram">АР</div>
             <h3>Александр Рудаков</h3><p class="team-patronym">Иванович</p>
             <span class="team-role">Дизайнер</span>
             <p class="team-desc">Брендинг, темы оформления и визуальная система интерфейса бота.</p>
           </article>
-          <article class="team-card reveal">
-            <div class="team-card-top"><span>04 / ПРОДВИЖЕНИЕ</span><span>↗</span></div>
+          <article class="team-card">
+            <div class="team-card-top"><span>04 / ПРОДВИЖЕНИЕ</span><span>&#8599;</span></div>
             <div class="team-monogram">ЕЛ</div>
             <h3>Егор Лобанов</h3><p class="team-patronym">Дмитриевич</p>
             <span class="team-role">SMM</span>
             <p class="team-desc">Telegram-канал проекта, контент и коммуникация со студентами.</p>
           </article>
-          <article class="team-card reveal">
-            <div class="team-card-top"><span>05 / ПРОДВИЖЕНИЕ</span><span>↗</span></div>
+          <article class="team-card">
+            <div class="team-card-top"><span>05 / ПРОДВИЖЕНИЕ</span><span>&#8599;</span></div>
             <div class="team-monogram">РП</div>
             <h3>Роман Перетыкин</h3><p class="team-patronym">Константинович</p>
             <span class="team-role">SMM</span>
             <p class="team-desc">Контент для студенческих чатов и развитие Telegram-канала проекта.</p>
           </article>
-          <article class="team-card reveal">
-            <div class="team-card-top"><span>06 / РАЗРАБОТКА</span><span>↗</span></div>
+          <article class="team-card">
+            <div class="team-card-top"><span>06 / РАЗРАБОТКА</span><span>&#8599;</span></div>
             <div class="team-monogram">ЯС</div>
             <h3>Ярослав Суханов</h3><p class="team-patronym">Иванович</p>
             <span class="team-role">Разработчик</span>
@@ -338,15 +314,73 @@
       </div>
     </section>
 
-    <!-- ============ 06 FAQ ============ -->
+    <!-- ============ 06 ДАННЫЕ ============ -->
+    <section class="section section-alt" id="privacy" aria-labelledby="privacy-title">
+      <div class="container">
+        <div class="section-top"><span class="section-index">06 / ДАННЫЕ</span><span>ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ</span></div>
+        <div class="section-heading">
+          <h2 class="display-heading" id="privacy-title">Какие данные<br><span class="orange-text">мы собираем.</span></h2>
+          <p>PSU Streak собирает минимум данных — только то, что нужно для привязки профиля к группе, расчёта стрика и показа расписания.</p>
+        </div>
+        <div class="privacy-layout">
+          <div class="privacy-grid">
+            <article class="info-panel">
+              <div class="info-panel-head"><svg aria-hidden="true"><use href="#icon-people"/></svg><h3>Что собираем</h3></div>
+              <ul class="check-list">
+                <li>Telegram ID и имя профиля</li>
+                <li>ФИО студента</li>
+                <li>Учебная группа</li>
+                <li>История отметок и текущий стрик</li>
+              </ul>
+            </article>
+            <article class="info-panel">
+              <div class="info-panel-head"><svg aria-hidden="true"><use href="#icon-scan"/></svg><h3>Зачем</h3></div>
+              <ul class="check-list">
+                <li>Привязка профиля к группе</li>
+                <li>Расчёт стрика и статистики</li>
+                <li>Показ расписания группы</li>
+              </ul>
+            </article>
+            <article class="info-panel">
+              <div class="info-panel-head"><svg aria-hidden="true"><use href="#icon-lock"/></svg><h3>Чего не собираем</h3></div>
+              <ul class="check-list">
+                <li>Номер телефона и e-mail</li>
+                <li>Геолокацию и контакты</li>
+                <li>Данные банковских карт</li>
+                <li>Пароли от сторонних сервисов</li>
+              </ul>
+            </article>
+            <article class="info-panel">
+              <div class="info-panel-head"><svg aria-hidden="true"><use href="#icon-people"/></svg><h3>Кому передаём</h3></div>
+              <ul class="check-list">
+                <li>Никому: данные не продаются</li>
+                <li>Не передаются третьим лицам, кроме случаев, требуемых законом</li>
+              </ul>
+            </article>
+          </div>
+          <aside class="privacy-rights">
+            <span class="channels-label">ПРАВА ПОЛЬЗОВАТЕЛЯ</span>
+            <dl>
+              <div><dt>Удаление профиля</dt><dd>Запрос на удаление данных в любой момент</dd></div>
+              <div><dt>Отказ от участия</dt><dd>Бот добровольный: можно не подключаться</dd></div>
+              <div><dt>Прозрачность</dt><dd>Видно, какие данные хранятся в профиле</dd></div>
+              <div><dt>Минимум данных</dt><dd>Собираем только то, что нужно для стрика</dd></div>
+            </dl>
+          </aside>
+        </div>
+        <p class="privacy-note">Данные хранятся на сервере проекта и используются только для работы бота. Сводка носит информационный характер.</p>
+      </div>
+    </section>
+
+    <!-- ============ 07 FAQ ============ -->
     <section class="section" id="faq" aria-labelledby="faq-title">
       <div class="container container-narrow">
-        <div class="section-top reveal"><span class="section-index">06 / FAQ</span><span>ЧАСТЫЕ ВОПРОСЫ</span></div>
-        <div class="section-heading reveal">
+        <div class="section-top"><span class="section-index">07 / FAQ</span><span>ЧАСТЫЕ ВОПРОСЫ</span></div>
+        <div class="section-heading">
           <h2 class="display-heading" id="faq-title">Коротко<br><span class="orange-text">о главном.</span></h2>
           <p>Собрали главное о регистрации, загрузке расписания из ЕТИС и отметках на занятиях.</p>
         </div>
-        <div class="faq-list reveal">
+        <div class="faq-list">
           <details class="faq-item" open>
             <summary>Нужно ли устанавливать отдельное приложение?<span class="faq-icon" aria-hidden="true"></span></summary>
             <div class="faq-body"><p>Нет. PSU Streak работает внутри Telegram. Достаточно запустить бота, выбрать группу и один раз привязать ФИО к профилю.</p></div>
@@ -373,20 +407,19 @@
           </details>
           <details class="faq-item">
             <summary>Участие обязательно для всех студентов?<span class="faq-icon" aria-hidden="true"></span></summary>
-            <div class="faq-body"><p>Нет. Использование бота добровольное: студент самостоятельно решает, подключаться ли к системе и вести личную серию посещений.</p></div>
+            <div class="faq-body"><p>Нет. Использование бота добровольное: студент самостоятельно решает, подключаться ли к системе и вести ли личную серию посещений.</p></div>
           </details>
         </div>
       </div>
     </section>
 
-    <!-- ============ JOIN / CTA ============ -->
+    <!-- ============ JOIN ============ -->
     <section class="join" id="join" aria-labelledby="join-title">
-      <div class="join-grain" aria-hidden="true"></div>
       <div class="container join-inner">
-        <div class="join-flame reveal"><img src="assets/logo.png" alt="" width="120" height="136"></div>
-        <h2 class="display-heading reveal" id="join-title">Готов зажечь<br><span class="orange-text">свой стрик?</span></h2>
-        <p class="reveal">Запусти бота в Telegram, выбери свою группу и один раз привяжи ФИО. После этого пары из расписания будут доступны прямо в профиле.</p>
-        <div class="join-channels reveal">
+        <div class="join-flame"><img src="assets/logo.png" alt="" width="104" height="104"></div>
+        <h2 class="display-heading" id="join-title">Готов зажечь<br><span class="orange-text">свой стрик?</span></h2>
+        <p>Запусти бота в Telegram, выбери свою группу и один раз привяжи ФИО. После этого пары из расписания будут доступны прямо в профиле.</p>
+        <div class="join-channels">
           <a class="qr-card" href="https://t.me/PSU_STREAK_bot"><img src="assets/qr-bot.svg" width="128" height="128" alt="QR-код: Telegram-бот"><strong>Telegram-бот</strong><small>@PSU_STREAK_bot</small></a>
           <a class="qr-card" href="https://t.me/PSUStreak"><img src="assets/qr-channel.svg" width="128" height="128" alt="QR-код: Telegram-канал"><strong>Telegram-канал</strong><small>@PSUStreak</small></a>
         </div>
@@ -397,7 +430,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <a class="brand" href="#top">
-        <span class="brand-mark"><img src="assets/logo.png" alt="" width="26" height="30"></span>
+        <span class="brand-mark"><img src="assets/logo.png" alt="" width="30" height="30"></span>
         <span class="brand-name">PSU<span>STREAK</span></span>
       </a>
       <nav class="footer-nav" aria-label="Навигация в подвале">
